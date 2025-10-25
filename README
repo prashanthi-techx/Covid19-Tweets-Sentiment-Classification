@@ -1,0 +1,22 @@
+COVID-19 Tweets Sentiment Classification
+
+This project classifies tweets about COVID-19 into sentiment categories using NLP and ML.
+
+How to run locally (summary)
+1. Put the dataset CSVs in the `data/` folder (see data/README.md).
+2. Create a Python virtual environment and install dependencies:
+   python -m venv .venv
+   source .venv/bin/activate # mac/linux
+.  venv\Scripts\activate # windows
+   pip install -r requirements.txt
+3.Run training:
+   python scripts/train_model.py
+
+
+Files
+- `notebooks/` — original and cleaned notebooks.
+- `src/` — Python modules (data loading, preprocessing, models).
+- `scripts/train_model.py` — runs preprocessing, feature extraction and training.
+
+Dataset
+Place `Corona_NLP_train.csv` and `Corona_NLP_test.csv` in the `data/` folder. See `data/README.md`.

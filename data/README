@@ -1,0 +1,14 @@
+# Data instructions
+
+This project uses the Corona_NLP dataset.
+
+Please download the following files and place them in this folder:
+
+- Corona_NLP_train.csv
+- Corona_NLP_test.csv
+
+Where to get them:
+- The dataset is commonly available on Kaggle (search "Corona_NLP").
+- After download, put files here: `covid19-tweets-classification/data/Corona_NLP_train.csv`
+
+Do not commit large CSVs to GitHub. Keep them locally or in Google Drive.
